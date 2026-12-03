@@ -82,6 +82,3 @@ if __name__ == "__main__":
         main()
     except (KeyboardInterrupt, EOFError):
         print("\nProgram dihentikan oleh pengguna.")
-
-
-#MANTAP
